@@ -15,13 +15,13 @@ Burpsuite is a modern-day web application penetration testing framework which is
 
 With burp suite penetration testing on web applications becomes easy.
 
-With burp suite, you can scan a website for discovering content, finding vulnerabilities and exploitation. This means you can intercept requests and responses from a website server to check for vulnerabilities and verifying vulnerabilities. You can download Burpsuite from Here.
+With burp suite, you can scan a website for discovering content, finding vulnerabilities and exploitation. This means you can intercept requests and responses from a website server to check for vulnerabilities and verifying vulnerabilities.
 
 **# Nmap**
 
 Nmap(Network Mapper) is an open-source tool, available in most Linux OS, people use it for network discovery and security auditing tools. Nmap is used by the system or network administrators to manage their networks. This means if you are a network administrator and you want to check which system is online, you can use Nmap to do this. You can also detect OS and services running on a network with this popular tool. It is a pre-installed tool in most Linux Operating Systems.
 
-Nmap has a great option called NSE(Nmap Scripting Engine) which extends the functionality of the Nmap tool. This means you can use a specific script from Nmap to detect vulnerabilities, do banner grabbing, etc. Nmap is also available in GUI which can be downloaded from here.
+Nmap has a great option called NSE(Nmap Scripting Engine) which extends the functionality of the Nmap tool. This means you can use a specific script from Nmap to detect vulnerabilities, do banner grabbing, etc. Nmap is also available in GUI.
 
 **### Zenmap**
 It is the graphical interface of the Nmap tool. If you love to use GUI then you can select this. You can download zenmap from Here.
